@@ -1,1780 +1,199 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ayuceutical Academy — Ayurvedic Pharma-Tech Mentorship</title>
-<meta name="description" content="India's pharma-tech mentorship academy for Ayurvedic doctors — from raw drug authentication to GMP manufacturing. Delivered across India, on campus and online.">
+<title>Ayuceutical® Academy | Ayurvedic Pharma-Tech Mentorship</title>
+<meta name="claude:search" content="Preview of a multi-page website for an Ayurvedic pharma-technology mentorship academy, in black, gold and cream. Pages cover a five-station curriculum, programmes for colleges, a student question corner, a photo gallery with a book, mentors and a join-the-team form.">
+<meta name="description" content="Rasashastra and Ayurvedic pharma-tech mentorship for colleges, BAMS/MD students and doctors. Five stations, from documents to batch release, taught by the team behind a GMP-certified unit.">
+<link rel="canonical" href="https://ayuceutical.in/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ayuceutical&reg; Academy">
+<meta property="og:title" content="Ayuceutical® Academy | Ayurvedic Pharma-Tech Mentorship">
+<meta property="og:description" content="Rasashastra and Ayurvedic pharma-tech mentorship for colleges, BAMS/MD students and doctors. Five stations, from documents to batch release, taught by the team behind a GMP-certified unit.">
+<meta property="og:url" content="https://ayuceutical.in/">
+<meta property="og:image" content="https://ayuceutical.in/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A0805">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A0805'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='40' fill='%23D4A940'%3Ea%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Josefin+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-:root {
-  --display: 'Cormorant Garamond', 'Georgia', serif;
-  --body: 'Josefin Sans', 'Helvetica Neue', sans-serif;
-  --ease: cubic-bezier(0.16, 1, 0.3, 1);
-  --gutter: max(16px, 5vw);
-}
-/* ── Dark theme (default) ── */
-[data-theme="dark"] {
-  --ground: #0A0805;
-  --surface: #131010;
-  --card: #1A1612;
-  --border: #2A231B;
-  --gold: #D4A940;
-  --gold-dim: #A8862F;
-  --gold-bright: #E8C45A;
-  --cream: #F5E6B0;
-  --text: #F5E6B0;
-  --text-muted: #9A8B6F;
-  --text-body: #C4B48E;
-  --nav-bg: rgba(10, 8, 5, 0.7);
-  --nav-bg-scroll: rgba(10, 8, 5, 0.95);
-  --hero-overlay-from: rgba(10,8,5,0.5);
-  --zone-overlay: rgba(10,8,5,0.94);
-  --zone-overlay-active: rgba(10,8,5,0.88);
-}
-/* ── Light theme ── */
-[data-theme="light"] {
-  --ground: #FDFAF5;
-  --surface: #F5F0E8;
-  --card: #FFFFFF;
-  --border: #E0D6C4;
-  --gold: #B8932E;
-  --gold-dim: #8A6E22;
-  --gold-bright: #D4A940;
-  --cream: #2A1F0E;
-  --text: #2A1F0E;
-  --text-muted: #6B5D4A;
-  --text-body: #4A3F2E;
-  --nav-bg: rgba(253, 250, 245, 0.85);
-  --nav-bg-scroll: rgba(253, 250, 245, 0.97);
-  --hero-overlay-from: rgba(253,250,245,0.5);
-  --zone-overlay: rgba(253,250,245,0.92);
-  --zone-overlay-active: rgba(253,250,245,0.82);
-}
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 80px;
-}
-body {
-  background: var(--ground);
-  color: var(--text-body);
-  font-family: var(--body);
-  font-weight: 300;
-  font-size: 15px;
-  line-height: 1.7;
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-}
-*, *::before, *::after { box-sizing: border-box; }
-img { max-width: 100%; display: block; }
-a { color: var(--gold); text-decoration: none; transition: color 0.3s; }
-a:hover { color: var(--gold-bright); }
-h1, h2, h3, h4 { font-family: var(--display); color: var(--cream); margin: 0; font-weight: 600; text-wrap: balance; }
-p { margin: 0 0 1em; }
-
-/* ── Nav ── */
-.nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 16px var(--gutter);
-  background: var(--nav-bg);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(212, 169, 64, 0.08);
-  transition: background 0.4s;
-}
-.nav-logo {
-  font-family: var(--display);
-  font-size: 22px; font-weight: 400;
-  color: var(--cream);
-  letter-spacing: 0.02em;
-}
-.nav-logo sup {
-  font-size: 10px;
-  color: var(--gold-dim);
-  vertical-align: super;
-  margin-left: 1px;
-}
-.nav-links {
-  display: flex; gap: 32px; list-style: none; margin: 0; padding: 0;
-}
-.nav-links a {
-  font-family: var(--body);
-  font-size: 12px; font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  transition: color 0.3s;
-}
-.nav-links a:hover { color: var(--cream); }
-.nav-cta {
-  font-family: var(--body);
-  font-size: 11px; font-weight: 600;
-  letter-spacing: 0.12em; text-transform: uppercase;
-  padding: 10px 24px;
-  background: var(--gold);
-  color: var(--ground);
-  border: none; border-radius: 40px;
-  cursor: pointer;
-  transition: background 0.3s, transform 0.3s;
-  display: inline-block;
-}
-.nav-cta:hover { background: var(--gold-bright); transform: translateY(-1px); color: var(--ground); }
-.nav-toggle {
-  display: none;
-  background: none; border: none; cursor: pointer;
-  width: 32px; height: 24px; position: relative;
-}
-.nav-toggle span {
-  display: block; width: 100%; height: 2px;
-  background: var(--cream);
-  position: absolute; left: 0;
-  transition: all 0.3s;
-}
-.nav-toggle span:nth-child(1) { top: 0; }
-.nav-toggle span:nth-child(2) { top: 11px; }
-.nav-toggle span:nth-child(3) { top: 22px; }
-
-@media (max-width: 768px) {
-  .nav-links, .nav-cta { display: none; }
-  .nav-toggle { display: block; }
-  .nav-logo { font-size: 18px; }
-  .nav.menu-open .nav-links {
-    display: flex; flex-direction: column;
-    position: absolute; top: 100%; left: 0; right: 0;
-    background: rgba(10,8,5,0.97);
-    padding: 24px var(--gutter);
-    gap: 20px;
-    border-bottom: 1px solid var(--border);
-  }
-  .nav.menu-open .nav-cta {
-    display: inline-block;
-    position: absolute; top: calc(100% + 140px); left: var(--gutter);
-  }
-}
-
-/* ── Hero ── */
-.hero {
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 120px var(--gutter) 80px;
-  position: relative;
-  overflow: hidden;
-  background: var(--ground);
-}
-.hero-video {
-  position: absolute; inset: 0; z-index: 0;
-  width: 100%; height: 100%;
-  object-fit: cover;
-  opacity: 0.45;
-}
-.hero-bg {
-  position: absolute; inset: 0; z-index: 0;
-  background:
-    radial-gradient(ellipse at 30% 60%, rgba(180,130,50,0.08) 0%, transparent 50%),
-    radial-gradient(ellipse at 70% 40%, rgba(160,110,40,0.06) 0%, transparent 50%);
-}
-.hero-overlay {
-  position: absolute; inset: 0;
-  background: radial-gradient(ellipse at 50% 40%, transparent 0%, rgba(10,8,5,0.5) 70%);
-  z-index: 1;
-}
-.hero-content {
-  position: relative; z-index: 2;
-  max-width: 820px;
-}
-.hero-eyebrow {
-  font-family: var(--body);
-  font-size: 12px; font-weight: 500;
-  letter-spacing: 0.25em; text-transform: uppercase;
-  color: var(--gold);
-  margin-bottom: 32px;
-  opacity: 0;
-  animation: fadeUp 1s 0.3s var(--ease) forwards;
-}
-.hero h1 {
-  font-size: clamp(36px, 7vw, 72px);
-  line-height: 1.08;
-  margin-bottom: 32px;
-  opacity: 0;
-  animation: fadeUp 1s 0.5s var(--ease) forwards;
-}
-.hero h1 em {
-  font-style: italic;
-  color: var(--gold);
-  font-weight: 400;
-}
-.hero-desc {
-  font-size: 16px;
-  color: var(--text-muted);
-  max-width: 640px;
-  margin: 0 auto 12px;
-  line-height: 1.9;
-  opacity: 0;
-  animation: fadeUp 1s 0.7s var(--ease) forwards;
-  font-style: italic;
-  font-family: var(--display);
-  font-size: 18px;
-}
-.hero-desc-sub {
-  font-size: 15px;
-  color: var(--text-muted);
-  max-width: 640px;
-  margin: 0 auto 48px;
-  line-height: 1.8;
-  opacity: 0;
-  animation: fadeUp 1s 0.8s var(--ease) forwards;
-}
-.hero-actions {
-  display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
-  opacity: 0;
-  animation: fadeUp 1s 0.9s var(--ease) forwards;
-}
-.hero-footer-line {
-  position: relative; z-index: 2;
-  margin-top: 56px;
-  font-family: var(--body);
-  font-size: 11px; font-weight: 500;
-  letter-spacing: 0.2em; text-transform: uppercase;
-  color: var(--text-muted);
-  opacity: 0;
-  animation: fadeUp 1s 1.1s var(--ease) forwards;
-}
-
-.btn-primary {
-  font-family: var(--body);
-  font-size: 12px; font-weight: 600;
-  letter-spacing: 0.1em; text-transform: uppercase;
-  padding: 16px 40px;
-  background: var(--gold);
-  color: var(--ground);
-  border: none; border-radius: 2px;
-  cursor: pointer;
-  transition: all 0.4s var(--ease);
-  display: inline-block;
-}
-.btn-primary:hover { background: var(--gold-bright); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(212,169,64,0.3); color: var(--ground); }
-.btn-outline {
-  font-family: var(--body);
-  font-size: 12px; font-weight: 500;
-  letter-spacing: 0.1em; text-transform: uppercase;
-  padding: 16px 40px;
-  background: transparent;
-  color: var(--cream);
-  border: 1px solid var(--border);
-  border-radius: 2px;
-  cursor: pointer;
-  transition: all 0.4s var(--ease);
-  display: inline-block;
-}
-.btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
-
-.hero-scroll {
-  position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
-  z-index: 2;
-  display: flex; flex-direction: column; align-items: center; gap: 8px;
-  color: var(--text-muted);
-  font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
-  animation: float 3s ease-in-out infinite;
-}
-.hero-scroll-line {
-  width: 1px; height: 40px;
-  background: linear-gradient(to bottom, var(--gold), transparent);
-}
-
-/* ── Credential Bar ── */
-.credential-bar {
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  padding: 20px var(--gutter);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-.credential-bar span {
-  font-family: var(--body);
-  font-size: 11px; font-weight: 600;
-  letter-spacing: 0.2em; text-transform: uppercase;
-  color: var(--gold-dim);
-}
-
-/* ── "Taught by" Full-width Hero Section ── */
-.taught-hero {
-  min-height: 80vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 100px var(--gutter);
-  position: relative;
-  overflow: hidden;
-}
-.taught-hero-bg {
-  position: absolute; inset: 0;
-  z-index: 0;
-}
-.taught-hero-bg img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  object-position: center 20%;
-  opacity: 0.35;
-  filter: grayscale(20%);
-}
-.taught-hero-overlay {
-  position: absolute; inset: 0;
-  background:
-    linear-gradient(180deg, rgba(10,8,5,0.4) 0%, rgba(10,8,5,0.7) 50%, rgba(10,8,5,0.95) 100%),
-    radial-gradient(ellipse at center, transparent 0%, rgba(10,8,5,0.5) 80%);
-  z-index: 1;
-}
-.taught-hero-content {
-  position: relative; z-index: 2;
-  max-width: 700px;
-}
-.taught-hero h2 {
-  font-size: clamp(36px, 6vw, 64px);
-  line-height: 1.1;
-  margin-bottom: 24px;
-}
-.taught-hero h2 em {
-  font-style: italic;
-  color: var(--gold);
-  font-weight: 400;
-}
-.taught-hero p {
-  font-size: 16px;
-  color: var(--text-muted);
-  line-height: 1.9;
-  max-width: 640px;
-  margin: 0 auto;
-}
-
-/* ── Certification Ladder ── */
-.ladder-section {
-  padding: 100px var(--gutter);
-  text-align: center;
-  overflow: hidden;
-}
-.ladder-intro {
-  max-width: 800px;
-  margin: 0 auto 56px;
-}
-.ladder-intro h2 {
-  font-size: clamp(28px, 4vw, 48px);
-  margin-bottom: 16px;
-}
-.ladder-intro p {
-  font-size: 18px;
-  color: var(--text-muted);
-  line-height: 1.8;
-  font-family: var(--display);
-  font-style: italic;
-}
-.ladder {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  max-width: 1000px;
-  margin: 0 auto;
-  position: relative;
-}
-/* Connecting line behind cards */
-.ladder::before {
-  content: '';
-  position: absolute;
-  top: 50%;
-  left: 10%;
-  right: 10%;
-  height: 1px;
-  background: linear-gradient(90deg, #C0C0C0 0%, #CD7F32 33%, #B87333 66%, var(--gold) 100%);
-  opacity: 0.3;
-  z-index: 0;
-}
-.ladder-step {
-  position: relative;
-  z-index: 1;
-  padding: 32px 20px 28px;
-  text-align: center;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background: var(--card);
-  transition: all 0.5s var(--ease);
-  cursor: default;
-}
-.ladder-step:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
-}
-/* Metallic top accent bar */
-.ladder-step::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 20%; right: 20%;
-  height: 3px;
-  border-radius: 0 0 3px 3px;
-  transition: all 0.5s var(--ease);
-}
-.ladder-step:hover::before {
-  left: 10%; right: 10%;
-}
-.ladder-step:nth-child(1)::before { background: linear-gradient(90deg, transparent, var(--gold), transparent); }
-.ladder-step:nth-child(2)::before { background: linear-gradient(90deg, transparent, #B87333, transparent); }
-.ladder-step:nth-child(3)::before { background: linear-gradient(90deg, transparent, #CD7F32, transparent); }
-.ladder-step:nth-child(4)::before { background: linear-gradient(90deg, transparent, #C0C0C0, transparent); }
-/* Glow on hover */
-.ladder-step:nth-child(1):hover { border-color: rgba(212,169,64,0.4); box-shadow: 0 12px 40px rgba(212,169,64,0.15); }
-.ladder-step:nth-child(2):hover { border-color: rgba(184,115,51,0.4); box-shadow: 0 12px 40px rgba(184,115,51,0.15); }
-.ladder-step:nth-child(3):hover { border-color: rgba(205,127,50,0.4); box-shadow: 0 12px 40px rgba(205,127,50,0.12); }
-.ladder-step:nth-child(4):hover { border-color: rgba(192,192,192,0.4); box-shadow: 0 12px 40px rgba(192,192,192,0.1); }
-/* Zone count ring */
-.ladder-zone-count {
-  width: 48px; height: 48px;
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  margin: 0 auto 16px;
-  font-family: var(--display);
-  font-size: 20px; font-weight: 700;
-  position: relative;
-}
-.ladder-step:nth-child(1) .ladder-zone-count {
-  background: linear-gradient(135deg, rgba(212,169,64,0.15), rgba(212,169,64,0.05));
-  border: 1.5px solid rgba(212,169,64,0.4);
-  color: var(--gold);
-}
-.ladder-step:nth-child(2) .ladder-zone-count {
-  background: linear-gradient(135deg, rgba(184,115,51,0.15), rgba(184,115,51,0.05));
-  border: 1.5px solid rgba(184,115,51,0.4);
-  color: #B87333;
-}
-.ladder-step:nth-child(3) .ladder-zone-count {
-  background: linear-gradient(135deg, rgba(205,127,50,0.15), rgba(205,127,50,0.05));
-  border: 1.5px solid rgba(205,127,50,0.4);
-  color: #CD7F32;
-}
-.ladder-step:nth-child(4) .ladder-zone-count {
-  background: linear-gradient(135deg, rgba(192,192,192,0.15), rgba(192,192,192,0.05));
-  border: 1.5px solid rgba(192,192,192,0.4);
-  color: #C0C0C0;
-}
-.ladder-metal {
-  font-family: var(--display);
-  font-size: clamp(24px, 2.5vw, 32px); font-weight: 700;
-  margin-bottom: 6px;
-  letter-spacing: 0.02em;
-}
-.ladder-metal.swarna {
-  background: linear-gradient(135deg, #E8C45A, #D4A940, #A8862F);
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-.ladder-metal.tamra {
-  background: linear-gradient(135deg, #D4956B, #B87333, #8B5A2B);
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-.ladder-metal.kansya {
-  background: linear-gradient(135deg, #E0A050, #CD7F32, #9A6428);
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-.ladder-metal.rajata {
-  background: linear-gradient(135deg, #E8E8E8, #C0C0C0, #8A8A8A);
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-.ladder-english {
-  font-family: var(--body);
-  font-size: 11px; font-weight: 500;
-  letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--text-muted);
-  margin-bottom: 14px;
-}
-.ladder-zones {
-  font-family: var(--body);
-  font-size: 12px; font-weight: 400;
-  color: var(--text-muted);
-  line-height: 1.5;
-}
-/* Light theme adjustments */
-[data-theme="light"] .ladder-metal.rajata { color: #7A7A7A; -webkit-text-fill-color: initial; background: none; }
-[data-theme="light"] .ladder-step { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-[data-theme="light"] .ladder-step:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.1); }
-
-@media (max-width: 768px) {
-  .ladder { grid-template-columns: 1fr 1fr; gap: 16px; }
-  .ladder::before { display: none; }
-}
-@media (max-width: 440px) {
-  .ladder { grid-template-columns: 1fr; max-width: 280px; }
-}
-
-/* ── Four Zones ── */
-.zones-section {
-  padding: 100px var(--gutter);
-  background: var(--surface);
-}
-.zones-header { margin-bottom: 16px; }
-.zones-header h2 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; margin-bottom: 16px; }
-.zones-header p { font-size: 16px; color: var(--text-muted); line-height: 1.8; max-width: 640px; }
-.zones-grid {
-  display: grid;
-  grid-template-columns: 3fr 1fr 1fr 1fr;
-  gap: 16px;
-  margin-top: 48px;
-}
-.zone-card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  overflow: hidden;
-  min-height: 440px;
-  position: relative;
-  cursor: pointer;
-  transition: all 0.6s var(--ease);
-}
-.zone-card:hover { border-color: rgba(212,169,64,0.3); }
-/* Gold inset frame */
-.zone-card::after {
-  content: '';
-  position: absolute;
-  inset: 14px;
-  border: 1px solid rgba(212,169,64,0.2);
-  pointer-events: none;
-  z-index: 3;
-  border-radius: 2px;
-  transition: border-color 0.6s var(--ease);
-}
-.zone-card.active::after { border-color: rgba(212,169,64,0.35); }
-/* Background photo */
-.zone-card-bg {
-  position: absolute; inset: 0;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  filter: blur(2px);
-  transition: all 0.6s var(--ease);
-}
-.zone-card.active .zone-card-bg {
-  filter: blur(0);
-}
-.zone-card:nth-child(1) .zone-card-bg { background-image: url('zones/zone-01-authenticate.jpg'); }
-.zone-card:nth-child(2) .zone-card-bg { background-image: url('zones/zone-02-make.jpg'); }
-.zone-card:nth-child(3) .zone-card-bg { background-image: url('zones/zone-03-licence.jpg'); }
-.zone-card:nth-child(4) .zone-card-bg { background-image: url('zones/zone-04-quality.jpg'); }
-/* Dark overlay — dual-layer: ::before = linear gradient, ::after = radial vignette */
-.zone-card-bg::before {
-  content: '';
-  position: absolute; inset: 0;
-  background: rgba(10,8,5,0.94);
-  z-index: 1;
-  transition: all 0.6s var(--ease);
-}
-.zone-card.active .zone-card-bg::before {
-  background: rgba(10,8,5,0.88);
-}
-.zone-card-bg::after {
-  content: '';
-  position: absolute; inset: 0;
-  background: radial-gradient(66% 66% at 50% 50%, rgba(10,8,5,0.75) 0%, rgba(10,8,5,0.95) 100%);
-  z-index: 1;
-  opacity: 0;
-  transition: opacity 0.6s var(--ease);
-  pointer-events: none;
-}
-.zone-card.active .zone-card-bg::after {
-  opacity: 1;
-}
-/* Vertical label for collapsed cards */
-.zone-card-label {
-  position: absolute;
-  z-index: 4;
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  white-space: nowrap;
-  font-family: var(--display);
-  font-size: 22px;
-  font-weight: 400;
-  color: var(--gold);
-  letter-spacing: 3px;
-  left: 50%;
-  top: 50%;
-  translate: -50% -50%;
-  opacity: 1;
-  transition: opacity 0.4s var(--ease);
-}
-.zone-card.active .zone-card-label { opacity: 0; pointer-events: none; }
-/* Expanded content */
-.zone-card-content {
-  position: relative;
-  z-index: 4;
-  padding: 48px 40px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  height: 100%;
-  max-width: 55%;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.5s var(--ease) 0.15s;
-}
-.zone-card.active .zone-card-content { opacity: 1; pointer-events: auto; }
-.zone-card-number {
-  font-family: var(--body);
-  font-size: 14px;
-  font-weight: 400;
-  color: var(--gold);
-  letter-spacing: 2px;
-  margin-bottom: 18px;
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-.zone-card-number::after {
-  content: '';
-  display: inline-block;
-  width: 44px;
-  height: 1px;
-  background: var(--gold);
-}
-.zone-card-title {
-  font-family: var(--display);
-  font-size: clamp(28px, 3.2vw, 44px);
-  font-weight: 600;
-  color: var(--cream);
-  line-height: 1.12;
-  margin-bottom: 14px;
-}
-.zone-card-subtitle {
-  font-family: var(--body);
-  font-size: 11px;
-  font-weight: 500;
-  color: var(--gold);
-  letter-spacing: 3.5px;
-  text-transform: uppercase;
-  margin-bottom: 22px;
-}
-.zone-card-desc {
-  font-size: 14px;
-  color: var(--text-body);
-  line-height: 1.75;
-  margin: 0 0 28px;
-}
-.zone-card-icon {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--gold-dim);
-  font-size: 20px;
-}
-.zone-card-icon::before,
-.zone-card-icon::after {
-  content: '';
-  width: 28px;
-  height: 1px;
-  background: var(--gold-dim);
-}
-@media (max-width: 900px) {
-  .zones-grid { grid-template-columns: 1fr 1fr; }
-  .zone-card { min-height: 340px; }
-  .zone-card-label { display: none; }
-  .zone-card-content { opacity: 1; pointer-events: auto; max-width: 100%; padding: 32px 28px; }
-  .zone-card-bg::before { background: linear-gradient(180deg, rgba(10,8,5,0.7) 0%, rgba(10,8,5,0.9) 100%) !important; }
-  .zone-card-bg::after { opacity: 1 !important; }
-  .zone-card::after { inset: 10px; }
-}
-@media (max-width: 500px) {
-  .zones-grid { grid-template-columns: 1fr; }
-}
-
-/* ── Two Ways In ── */
-.routes-section {
-  padding: 100px var(--gutter);
-}
-.routes-header {
-  margin-bottom: 48px;
-}
-.routes-header h2 {
-  font-size: clamp(32px, 5vw, 52px);
-  line-height: 1.12;
-  margin-bottom: 16px;
-}
-.routes-header p {
-  font-size: 16px;
-  color: var(--text-muted);
-  line-height: 1.8;
-  max-width: 560px;
-}
-.routes-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 32px;
-}
-.route-card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 48px 40px;
-  display: flex; flex-direction: column;
-  transition: all 0.5s var(--ease);
-}
-.route-card:hover {
-  border-color: rgba(212,169,64,0.3);
-  transform: translateY(-4px);
-  box-shadow: 0 16px 48px rgba(0,0,0,0.4);
-}
-.route-label {
-  font-family: var(--body);
-  font-size: 11px; font-weight: 600;
-  letter-spacing: 0.15em; text-transform: uppercase;
-  color: var(--gold);
-  margin-bottom: 12px;
-}
-.route-name {
-  font-family: var(--display);
-  font-size: clamp(28px, 4vw, 36px);
-  color: var(--cream);
-  margin-bottom: 16px;
-  line-height: 1.2;
-}
-.route-desc {
-  font-size: 15px;
-  color: var(--text-muted);
-  line-height: 1.8;
-  flex: 1;
-  margin-bottom: 24px;
-}
-.route-features {
-  list-style: none; padding: 0; margin: 0 0 28px;
-  border-top: 1px solid var(--border);
-  padding-top: 20px;
-}
-.route-features li {
-  font-size: 14px;
-  color: var(--text-body);
-  padding: 8px 0;
-}
-.route-features li strong {
-  color: var(--cream);
-  font-weight: 500;
-}
-.route-note {
-  font-size: 13px;
-  color: var(--text-muted);
-  margin-top: 12px;
-  font-style: italic;
-}
-@media (max-width: 768px) {
-  .routes-grid { grid-template-columns: 1fr; }
-}
-
-/* ── Mentors Section ── */
-.mentors-section {
-  padding: 100px var(--gutter);
-  background: var(--surface);
-}
-/* ── Lead mentors row ── */
-.mentors-leads {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 32px;
-  margin-top: 48px;
-  margin-bottom: 48px;
-}
-/* ── Mentor card ── */
-.mentor-card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  overflow: hidden;
-  transition: border-color 0.3s;
-}
-.mentor-card:hover {
-  border-color: rgba(212,169,64,0.3);
-}
-.mentor-card-img {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  display: block;
-}
-.mentor-card-body {
-  padding: 20px;
-}
-.mentor-card-name {
-  font-family: var(--display);
-  font-size: 22px;
-  color: var(--cream);
-  margin-bottom: 4px;
-}
-.mentor-card-role {
-  font-family: var(--body);
-  font-size: 11px; font-weight: 600;
-  letter-spacing: 0.12em; text-transform: uppercase;
-  color: var(--gold);
-  margin-bottom: 4px;
-}
-.mentor-card-loc {
-  font-size: 12px;
-  color: var(--text-muted);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  margin-bottom: 14px;
-}
-.mentor-card-bio {
-  font-size: 14px;
-  color: var(--text-muted);
-  line-height: 1.7;
-}
-/* ── Cadre heading ── */
-.mentor-cadre-heading {
-  font-family: var(--body);
-  font-size: 11px; font-weight: 600;
-  letter-spacing: 0.15em; text-transform: uppercase;
-  color: var(--text-muted);
-  margin-bottom: 28px;
-  display: flex; align-items: center; gap: 12px;
-}
-.mentor-cadre-heading::after {
-  content: '';
-  flex: 1;
-  height: 1px;
-  background: var(--border);
-}
-/* ── Cadre grid ── */
-.mentors-cadre-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 24px;
-  margin-bottom: 24px;
-}
-.mentors-cadre-grid .mentor-card-img {
-  object-position: center 20%;
-}
-.mentors-cadre-grid .mentor-card-name {
-  font-size: 18px;
-}
-.mentors-cadre-grid .mentor-card-bio {
-  font-size: 13px;
-  line-height: 1.65;
-}
-.mentor-cadre-note {
-  font-size: 13px;
-  color: var(--text-muted);
-  font-style: italic;
-  margin-top: 20px;
-}
-@media (max-width: 1024px) {
-  .mentors-cadre-grid { grid-template-columns: repeat(3, 1fr); }
-}
-@media (max-width: 768px) {
-  .mentors-leads { grid-template-columns: 1fr; gap: 24px; }
-  .mentors-cadre-grid { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 480px) {
-  .mentors-cadre-grid { grid-template-columns: 1fr; }
-}
-
-/* ── About text ── */
-.about-text {
-  max-width: 640px;
-  margin-bottom: 48px;
-}
-.about-text p {
-  font-size: 16px;
-  color: var(--text-muted);
-  line-height: 1.9;
-}
-
-/* ── Stats Row ── */
-.stats-row {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-.stat {
-  padding: 48px 24px;
-  text-align: center;
-  border-right: 1px solid var(--border);
-}
-.stat:last-child { border-right: none; }
-.stat-value {
-  font-family: var(--display);
-  font-size: clamp(28px, 4vw, 48px);
-  color: var(--cream);
-  font-weight: 700;
-  margin-bottom: 4px;
-  line-height: 1;
-}
-.stat-label {
-  font-family: var(--body);
-  font-size: 11px; font-weight: 500;
-  letter-spacing: 0.12em; text-transform: uppercase;
-  color: var(--text-muted);
-}
-@media (max-width: 600px) {
-  .stats-row { grid-template-columns: repeat(2, 1fr); }
-  .stat:nth-child(2) { border-right: none; }
-  .stat:nth-child(1), .stat:nth-child(2) { border-bottom: 1px solid var(--border); }
-}
-
-/* ── CTA Section ── */
-.cta-section {
-  padding: 120px var(--gutter);
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 64px;
-  align-items: center;
-}
-.cta-heading h2 {
-  font-size: clamp(32px, 5vw, 52px);
-  line-height: 1.12;
-}
-.cta-content p {
-  font-size: 16px;
-  color: var(--text-muted);
-  line-height: 1.8;
-  margin-bottom: 32px;
-}
-.cta-actions {
-  display: flex; flex-direction: column; gap: 12px;
-}
-.cta-actions .btn-primary, .cta-actions .btn-outline {
-  text-align: center;
-  max-width: 320px;
-}
-@media (max-width: 768px) {
-  .cta-section { grid-template-columns: 1fr; gap: 32px; }
-}
-
-/* ── Footer ── */
-.footer {
-  border-top: 1px solid var(--border);
-  padding: 64px var(--gutter) 40px;
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
-  gap: 48px;
-}
-.footer-brand {
-  font-family: var(--display);
-  font-size: 20px; font-weight: 400;
-  color: var(--cream);
-  margin-bottom: 16px;
-}
-.footer-brand sup {
-  font-size: 10px;
-  color: var(--gold-dim);
-}
-.footer-desc {
-  font-size: 13px;
-  color: var(--text-muted);
-  line-height: 1.8;
-  max-width: 320px;
-  font-family: var(--display);
-  font-style: italic;
-  font-size: 15px;
-}
-.footer-heading {
-  font-family: var(--body);
-  font-size: 11px; font-weight: 600;
-  letter-spacing: 0.15em; text-transform: uppercase;
-  color: var(--cream);
-  margin-bottom: 20px;
-}
-.footer-links {
-  list-style: none; padding: 0; margin: 0;
-  display: flex; flex-direction: column; gap: 12px;
-}
-.footer-links a, .footer-links span {
-  font-size: 13px;
-  color: var(--text-muted);
-  transition: color 0.3s;
-}
-.footer-links a:hover { color: var(--gold); }
-.footer-bottom {
-  grid-column: 1 / -1;
-  border-top: 1px solid var(--border);
-  padding-top: 24px;
-  display: flex; justify-content: space-between; align-items: center;
-  flex-wrap: wrap; gap: 12px;
-  font-size: 12px; color: var(--text-muted);
-}
-@media (max-width: 768px) {
-  .footer { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 500px) {
-  .footer { grid-template-columns: 1fr; }
-}
-
-/* ── WhatsApp float ── */
-.whatsapp-float {
-  position: fixed;
-  bottom: 28px; right: 28px;
-  z-index: 99;
-  width: 56px; height: 56px;
-  background: #25D366;
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  box-shadow: 0 4px 24px rgba(37, 211, 102, 0.4);
-  transition: transform 0.3s;
-  color: #fff;
-  font-size: 28px;
-}
-.whatsapp-float:hover { transform: scale(1.1); color: #fff; }
-.whatsapp-float::after {
-  content: '';
-  position: absolute; inset: -6px;
-  border: 2px solid rgba(37, 211, 102, 0.3);
-  border-radius: 50%;
-  animation: waPulse 2s ease-in-out infinite;
-}
-
-/* ── Scroll reveal ── */
-.reveal {
-  opacity: 0;
-  transform: translateY(32px);
-  transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
-}
-.reveal.visible { opacity: 1; transform: translateY(0); }
-.reveal-stagger > * {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
-}
-.reveal-stagger.visible > * { opacity: 1; transform: translateY(0); }
-.reveal-stagger.visible > *:nth-child(1) { transition-delay: 0s; }
-.reveal-stagger.visible > *:nth-child(2) { transition-delay: 0.1s; }
-.reveal-stagger.visible > *:nth-child(3) { transition-delay: 0.15s; }
-.reveal-stagger.visible > *:nth-child(4) { transition-delay: 0.2s; }
-.reveal-stagger.visible > *:nth-child(5) { transition-delay: 0.25s; }
-.reveal-stagger.visible > *:nth-child(6) { transition-delay: 0.3s; }
-.reveal-stagger.visible > *:nth-child(7) { transition-delay: 0.35s; }
-
-/* ── Animations ── */
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(24px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes float {
-  0%, 100% { transform: translateX(-50%) translateY(0); }
-  50% { transform: translateX(-50%) translateY(-8px); }
-}
-@keyframes waPulse {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.3); opacity: 0; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
-  }
-  .reveal { opacity: 1; transform: none; }
-  .reveal-stagger > * { opacity: 1; transform: none; }
-}
-
-/* ── Grain ── */
-.grain {
-  position: fixed; inset: 0; z-index: 200;
-  pointer-events: none;
-  opacity: 0.025;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-repeat: repeat;
-}
-
-/* ── Light theme overrides ── */
-[data-theme="light"] .hero-overlay {
-  background: radial-gradient(ellipse at 50% 40%, transparent 0%, rgba(253,250,245,0.6) 70%);
-}
-[data-theme="light"] .hero-video { opacity: 0.25; }
-[data-theme="light"] .hero-bg {
-  background:
-    radial-gradient(ellipse at 30% 60%, rgba(184,147,46,0.06) 0%, transparent 50%),
-    radial-gradient(ellipse at 70% 40%, rgba(184,147,46,0.04) 0%, transparent 50%);
-}
-[data-theme="light"] .taught-hero-overlay {
-  background:
-    linear-gradient(180deg, rgba(253,250,245,0.4) 0%, rgba(253,250,245,0.7) 50%, rgba(253,250,245,0.95) 100%),
-    radial-gradient(ellipse at center, transparent 0%, rgba(253,250,245,0.5) 80%);
-}
-[data-theme="light"] .zone-card-bg::before { background: var(--zone-overlay); }
-[data-theme="light"] .zone-card.active .zone-card-bg::before { background: var(--zone-overlay-active); }
-[data-theme="light"] .zone-card-bg::after {
-  background: radial-gradient(66% 66% at 50% 50%, rgba(253,250,245,0.7) 0%, rgba(253,250,245,0.92) 100%);
-}
-[data-theme="light"] .zone-card-label { color: var(--gold); }
-[data-theme="light"] .whatsapp-float { box-shadow: 0 4px 24px rgba(37, 211, 102, 0.25); }
-[data-theme="light"] .grain { opacity: 0.012; }
-[data-theme="light"] .nav { border-bottom-color: rgba(0,0,0,0.06); }
-[data-theme="light"] .credential-bar { border-color: var(--border); }
-[data-theme="light"] .nav.menu-open .nav-links { background: rgba(253,250,245,0.97); }
-[data-theme="light"] .ladder-metal.rajata { color: #7A7A7A; }
-
-/* ── Theme + Language Toggle ── */
-.site-controls {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-right: 12px;
-}
-.toggle-btn {
-  background: none;
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 6px 12px;
-  font-family: var(--body);
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-  cursor: pointer;
-  transition: all 0.3s;
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  white-space: nowrap;
-}
-.toggle-btn:hover {
-  border-color: var(--gold);
-  color: var(--gold);
-}
-.toggle-btn .icon { font-size: 14px; line-height: 1; }
-@media (max-width: 768px) {
-  .site-controls {
-    position: absolute;
-    top: 100%;
-    right: var(--gutter);
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 8px;
-    margin-right: 0;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.3s;
-    z-index: 101;
-  }
-  .nav.menu-open .site-controls {
-    opacity: 1;
-    pointer-events: auto;
-  }
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Josefin+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Ayuceutical® Academy","url":"https://ayuceutical.in","logo":"https://ayuceutical.in/og.png","email":"academy@ayuceutical.in","telephone":"+91-82192-83100","parentOrganization":{"@type":"Organization","name":"Ayuceutical® Wellness & Academy Pvt. Ltd."},"address":{"@type":"PostalAddress","streetAddress":"Fatehpur","addressLocality":"Dharamshala","addressRegion":"Himachal Pradesh","postalCode":"176215","addressCountry":"IN"},"sameAs":["https://instagram.com/ayuceutical"]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="announce"><b>New</b>Sampannam Yogyaushadham, launched at WAC 2026, is now on Amazon &amp; Kindle. <a href="gallery.html#book">See the book</a></div>
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="index.html"><span class="brand-name">Ayuceutical<sup>&reg;</sup> Academy</span><span class="brand-sub">Ayurvedic Pharma-Tech Mentorship</span></a>
+    <ul class="menu"><li><a href="curriculum.html">Curriculum</a></li><li><a href="programmes.html">Programmes</a></li><li><a href="colleges.html">For Colleges</a></li><li><a href="student-corner.html">Student Corner</a></li><li><a href="gallery.html">Gallery</a></li><li class="has-sub"><button type="button" aria-expanded="false">About</button><ul class="sub"><li><a href="about.html">Academy &amp; Mentors<small>Who teaches, and the unit behind it</small></a></li><li><a href="join.html">Join Our Team<small>Mentors, coordinators, ambassadors</small></a></li></ul></li><li><a href="contact.html">Contact</a></li><li class="mobile-cta"><a class="btn btn-gold" href="colleges.html#enquire">Enquire for your college</a></li></ul>
+    <a class="btn btn-gold nav-cta" href="colleges.html#enquire">Enquire</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<main id="main">
 
-<div class="grain" aria-hidden="true"></div>
-
-<!-- Navigation -->
-<nav class="nav" id="mainNav">
-  <div class="nav-logo">Ayuceutical<sup>&reg;</sup> Academy</div>
-  <ul class="nav-links">
-    <li><a href="#curriculum" data-i18n="nav.curriculum">Curriculum</a></li>
-    <li><a href="#programmes" data-i18n="nav.programmes">Programmes</a></li>
-    <li><a href="#mentors" data-i18n="nav.mentors">Mentors</a></li>
-    <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-  </ul>
-  <div class="site-controls">
-    <button class="toggle-btn" id="themeToggle" aria-label="Toggle theme"><span class="icon" id="themeIcon">&#9788;</span> <span id="themeLabel">Light</span></button>
-    <button class="toggle-btn" id="langToggle" aria-label="Toggle language"><span class="icon">&#127760;</span> <span id="langLabel">HI</span></button>
-  </div>
-  <a href="#contact" class="nav-cta" data-i18n="nav.cta">Get Started</a>
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<!-- Hero -->
 <section class="hero">
-  <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
-    <source src="hero-video.mp4" type="video/mp4">
-  </video>
-  <div class="hero-bg"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <div class="hero-eyebrow" data-i18n="hero.eyebrow">Ayurvedic Pharma-Tech Mentorship &middot; India</div>
-    <h1 data-i18n="hero.title">You can recite the classics.<br><em>Can you make the medicine?</em></h1>
-    <p class="hero-desc" data-i18n="hero.desc">Ayuceutical&reg; Academy is a mentorship programme in Rasashastra and Ayurvedic pharmaceutics &mdash; authentication, preparation, licensing and quality law.</p>
-    <p class="hero-desc-sub" data-i18n="hero.sub">Colleges bring it to campus for a full batch. Individual doctors and students join a cohort directly.</p>
-    <div class="hero-actions">
-      <a href="#programmes" class="btn-primary" data-i18n="hero.cta1">Find Your Route</a>
-      <a href="#curriculum" class="btn-outline" data-i18n="hero.cta2">See the Curriculum</a>
-    </div>
-  </div>
-  <div class="hero-footer-line" data-i18n="hero.footer">Delivered across India, on campus and online</div>
-  <div class="hero-scroll">
-    <span>Scroll</span>
-    <div class="hero-scroll-line"></div>
-  </div>
-</section>
-
-<!-- Credential Bar -->
-<div class="credential-bar reveal">
-  <span>AYUSH Lic. HP-301-Ay</span>
-  <span>&middot;</span>
-  <span>Kangra, Himachal Pradesh</span>
-</div>
-
-<!-- Taught By — Full Width Hero -->
-<section class="taught-hero" id="about">
-  <div class="taught-hero-bg">
-    <img src="mentors/mentors-group.jpg" alt="Dr. Neetika Saroch, Dr. Vikas Saroch and mentor at the academy" loading="lazy">
-  </div>
-  <div class="taught-hero-overlay"></div>
-  <div class="taught-hero-content reveal">
-    <h2 data-i18n="taught.title">Taught by people<br>who still <em>do the work</em></h2>
-    <p data-i18n="taught.desc">Taught by MD specialists who run a GMP-certified manufacturing unit, so what you learn is what production actually requires.</p>
-  </div>
-</section>
-
-<!-- Certification Ladder -->
-<section class="ladder-section" id="certification">
-  <div class="reveal">
-    <div style="font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;" data-i18n="ladder.eyebrow">The Certification Ladder</div>
-    <div class="ladder-intro">
-      <h2 data-i18n="ladder.title">Named for the metals of Rasashastra. Each zone completed moves a student one rung.</h2>
-    </div>
-  </div>
-  <div class="ladder reveal">
-    <div class="ladder-step">
-      <div class="ladder-zone-count">4</div>
-      <div class="ladder-metal swarna" data-i18n="ladder-swarna">Swarna</div>
-      <div class="ladder-english" data-i18n="ladder-swarna-en">Gold</div>
-      <div class="ladder-zones" data-i18n="ladder-swarna-desc">All four zones, with certificate</div>
-    </div>
-    <div class="ladder-step">
-      <div class="ladder-zone-count">1</div>
-      <div class="ladder-metal tamra" data-i18n="ladder-tamra">Tamra</div>
-      <div class="ladder-english" data-i18n="ladder-tamra-en">Copper</div>
-      <div class="ladder-zones" data-i18n="ladder-tamra-desc">One zone mastery</div>
-    </div>
-    <div class="ladder-step">
-      <div class="ladder-zone-count">2</div>
-      <div class="ladder-metal kansya" data-i18n="ladder-kansya">Kansya</div>
-      <div class="ladder-english" data-i18n="ladder-kansya-en">Bronze</div>
-      <div class="ladder-zones" data-i18n="ladder-kansya-desc">Two zone mastery</div>
-    </div>
-    <div class="ladder-step">
-      <div class="ladder-zone-count">3</div>
-      <div class="ladder-metal rajata" data-i18n="ladder-rajata">Rajata</div>
-      <div class="ladder-english" data-i18n="ladder-rajata-en">Silver</div>
-      <div class="ladder-zones" data-i18n="ladder-rajata-desc">Three zone mastery</div>
+  <video autoplay muted loop playsinline aria-hidden="true" poster="assets/stations/make.jpg"><source src="hero-video.mp4" type="video/mp4"></video>
+  <div class="hero-inner">
+    <span class="eyebrow">Welcome to Ayuceutical&reg; Academy</span>
+    <h1>You can recite the classics.<br><em>Can you make the medicine?</em></h1>
+    <p>A mentorship programme in Rasashastra and Ayurvedic pharma-technology. It takes BAMS and MD scholars from documents and raw material to a released batch, taught by doctors who run a GMP-certified unit.</p>
+    <div class="actions" style="justify-content:center">
+      <a class="btn btn-gold" href="colleges.html">For Colleges &amp; Principals</a>
+      <a class="btn btn-line" href="student-corner.html">Student Corner</a>
     </div>
   </div>
 </section>
 
-<!-- Four Zones -->
-<section class="zones-section" id="curriculum">
-  <div class="zones-header reveal">
-    <h2 data-i18n="zones.title">Four zones, taught in sequence</h2>
-    <p data-i18n="zones.desc">Each zone is a working session with materials in hand. Students authenticate, prepare, document and defend &mdash; in that order, because that is the order the work happens in.</p>
+<div class="notices"><div class="wrap">
+  <a class="notice" href="gallery.html#book"><span class="tag">Book</span><span>Sampannam Yogyaushadham was launched at WAC 2026, Bhubaneswar. Paperback and Kindle editions are on Amazon.</span></a>
+  <a class="notice" href="colleges.html#enquire"><span class="tag">Colleges</span><span>2027 campus sessions are open. Principals and RIEDC coordinators can enquire for a date.</span></a>
+  <a class="notice" href="student-corner.html#ask"><span class="tag">Students</span><span>Have a question about careers, manufacturing or licensing? Ask it in the Student Corner.</span></a>
+</div></div>
+
+<section>
+  <div class="wrap split">
+    <div class="split-media reveal"><img src="mentors/mentors-group.jpg" alt="Dr. Neetika Saroch, Dr. Vikas Saroch and an academy mentor" loading="lazy"></div>
+    <div class="split-copy reveal">
+      <span class="eyebrow">About the academy</span>
+      <h2>Taught by people who still <em>do the work</em></h2>
+      <p>The academy is led by Dr. Vikas Saroch and Dr. Neetika Saroch, both MD (Ayurveda). The teaching comes from the technical direction of HHAP, a GMP-certified Ayurvedic manufacturing unit (AYUSH Lic. HP-301-Ay) in Kangra, Himachal Pradesh.</p>
+      <p>So sessions are demonstrations, not lectures. What students see is what production actually requires.</p>
+      <div class="actions"><a class="link-arrow" href="about.html">Meet the mentors</a></div>
+    </div>
   </div>
-  <div class="zones-grid reveal-stagger">
-    <div class="zone-card active" data-zone="0">
-      <div class="zone-card-bg"></div>
-      <div class="zone-card-label" data-i18n="zone1.label">01 &ensp; Authenticate</div>
-      <div class="zone-card-content">
-        <div class="zone-card-number">01</div>
-        <div class="zone-card-title" data-i18n="zone1.title">Authenticate</div>
-        <div class="zone-card-subtitle" data-i18n="zone1.sub">Raw Drug Identity</div>
-        <p class="zone-card-desc" data-i18n="zone1.desc">Organoleptic and chemical identification of herbs, minerals and metals.</p>
-        <div class="zone-card-icon">&#9883;</div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">The curriculum</span>
+      <h2>Five stations, taught in sequence</h2>
+      <p class="lead muted">Every programme follows the same path a product follows in a licensed unit: paperwork first, then material, making, procedure and the release decision.</p>
+    </div>
+    <div class="stations reveal"><a class="station" href="curriculum.html#documents"><div class="dot">01</div><div><span class="sk">Anugya</span><h3>Documents</h3><p>Licences, GMP files, master formula and the records a unit runs on.</p></div></a><a class="station" href="curriculum.html#raw-material"><div class="dot">02</div><div><span class="sk">Parichaya</span><h3>Raw Material</h3><p>Identify herbs, minerals and metals; spot substitutes; evaluate suppliers.</p></div></a><a class="station" href="curriculum.html#make"><div class="dot">03</div><div><span class="sk">Nirmana</span><h3>Make</h3><p>Shodhana, marana and classical dosage forms, demonstrated end to end.</p></div></a><a class="station" href="curriculum.html#procedure"><div class="dot">04</div><div><span class="sk">Prakriya</span><h3>Procedure</h3><p>SOPs, batch records, in-process control, yield and line clearance.</p></div></a><a class="station" href="curriculum.html#quality-release"><div class="dot">05</div><div><span class="sk">Pariksha &middot; Anumodana</span><h3>Quality Control &amp; Release</h3><p>Testing to specification, reading results and the batch-release decision.</p></div></a></div>
+    <div class="actions reveal" style="justify-content:center;margin-top:48px"><a class="btn btn-line" href="curriculum.html">Explore the curriculum</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Two ways in</span>
+      <h2>Bring it to your campus, or join a cohort</h2>
+    </div>
+    <div class="split reveal">
+      <div class="split-media"><img src="assets/stations/procedure.jpg" alt="Manufacturing line in a GMP unit" loading="lazy"></div>
+      <div class="split-copy">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></svg></div>
+        <span class="eyebrow">Route one &middot; For colleges</span>
+        <h3>Campus seminars and pharma-tech workshops</h3>
+        <p>A 2-hour seminar for the whole batch, or a 1&ndash;2 day hands-on workshop. Arranged through your entrepreneurship cell or RIEDC coordinator. The institution pays the fee, and students pay nothing.</p>
+        <div class="actions"><a class="btn btn-gold" href="colleges.html#enquire">Enquire for a session</a><a class="link-arrow" href="programmes.html">Compare formats</a></div>
       </div>
     </div>
-    <div class="zone-card" data-zone="1">
-      <div class="zone-card-bg"></div>
-      <div class="zone-card-label" data-i18n="zone2.label">02 &ensp; Make</div>
-      <div class="zone-card-content">
-        <div class="zone-card-number">02</div>
-        <div class="zone-card-title" data-i18n="zone2.title">Make</div>
-        <div class="zone-card-subtitle" data-i18n="zone2.sub">Classical Manufacturing</div>
-        <p class="zone-card-desc" data-i18n="zone2.desc">Hands-on preparation of Bhasma, Asava-Arishta, Sneha Kalpana and more using traditional methods.</p>
-        <div class="zone-card-icon">&#9874;</div>
-      </div>
-    </div>
-    <div class="zone-card" data-zone="2">
-      <div class="zone-card-bg"></div>
-      <div class="zone-card-label" data-i18n="zone3.label">03 &ensp; Licence to launch</div>
-      <div class="zone-card-content">
-        <div class="zone-card-number">03</div>
-        <div class="zone-card-title" data-i18n="zone3.title">Licence to launch</div>
-        <div class="zone-card-subtitle" data-i18n="zone3.sub">Regulatory &amp; Licensing</div>
-        <p class="zone-card-desc" data-i18n="zone3.desc">AYUSH licensing, GMP compliance, FSSAI registration and product-launch documentation.</p>
-        <div class="zone-card-icon">&#9997;</div>
-      </div>
-    </div>
-    <div class="zone-card" data-zone="3">
-      <div class="zone-card-bg"></div>
-      <div class="zone-card-label" data-i18n="zone4.label">04 &ensp; Quality and law</div>
-      <div class="zone-card-content">
-        <div class="zone-card-number">04</div>
-        <div class="zone-card-title" data-i18n="zone4.title">Quality and law</div>
-        <div class="zone-card-subtitle" data-i18n="zone4.sub">Testing and Compliance</div>
-        <p class="zone-card-desc" data-i18n="zone4.desc">Drug Testing Laboratory protocols, specification writing, and the advertising and labelling rules that govern every Ayurvedic product sold in India.</p>
-        <div class="zone-card-icon">&#9878;</div>
+    <div class="split flip reveal">
+      <div class="split-media"><img src="assets/stations/make.jpg" alt="Classical preparation with mortar and raw drugs" loading="lazy"></div>
+      <div class="split-copy">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M2.5 9 12 5l9.5 4-9.5 4z"/><path d="M6.5 10.8V15c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3v-4.2M21.5 9v5"/></svg></div>
+        <span class="eyebrow">Route two &middot; For doctors &amp; students</span>
+        <h3>The Founder Track cohort</h3>
+        <p>A small 8&ndash;12 week cohort through all five stations with the same mentors, plus guidance on what comes after: setting up a unit, a wellness centre or an export line. It ends with a Certificate of Completion.</p>
+        <div class="actions"><a class="btn btn-gold" href="student-corner.html#ask">Ask about the next cohort</a><a class="link-arrow" href="programmes.html#founder-track">Founder Track details</a></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Two Ways In -->
-<section class="routes-section" id="programmes">
-  <div class="routes-header reveal">
-    <h2 data-i18n="routes.title">Two ways in</h2>
-    <p data-i18n="routes.desc">The curriculum is the same either way. What differs is who arranges it, how long you spend, and how close the guidance gets.</p>
-  </div>
-  <div class="routes-grid reveal-stagger">
-    <div class="route-card">
-      <div class="route-label" data-i18n="route1.label">Route One</div>
-      <div class="route-name" data-i18n="route1.name">For colleges</div>
-      <p class="route-desc" data-i18n="route1.desc">We come to your campus and teach a full batch. Arranged through the entrepreneurship cell, paid for by the institution.</p>
-      <ul class="route-features">
-        <li data-i18n="route1.f1"><strong>Campus seminar</strong> &mdash; 2 hours, whole batch</li>
-        <li data-i18n="route1.f2"><strong>Pharma-tech workshop</strong> &mdash; 1&ndash;2 days, hands-on</li>
-        <li data-i18n="route1.f3"><strong>Industry partnership</strong> &mdash; discussed case by case</li>
-      </ul>
-      <a href="mailto:academy@ayuceutical.in?subject=College%20Partnership%20Enquiry" class="btn-primary" style="align-self:flex-start;" data-i18n="route1.cta">Request a Proposal</a>
-      <p class="route-note" data-i18n="route1.note">For principals and RIEDC coordinators. Institutional fee; students pay nothing.</p>
+<section class="ink">
+  <div class="wrap book" id="book-teaser">
+    <div class="book-cover reveal">
+      <img src="assets/book/cover.jpg" alt="Cover of Sampannam Yogyaushadham" data-optional>
+      <span class="bc-top">Ayuceutical&reg; Academy Handbook</span>
+      <span class="bc-title">Sampannam Yogyaushadham</span>
+      <span class="bc-sub">Ayurvedic pharma-technology</span>
+      <span class="bc-auth">Dr. Vikas Saroch &middot; Dr. Neetika Saroch<br>Dr. Gaurav Desai</span>
     </div>
-    <div class="route-card">
-      <div class="route-label" data-i18n="route2.label">Route Two</div>
-      <div class="route-name" data-i18n="route2.name">For doctors and students</div>
-      <p class="route-desc" data-i18n="route2.desc">Join a small cohort yourself. Eight to twelve weeks of direct mentorship through all four zones, with the same mentors throughout.</p>
-      <ul class="route-features">
-        <li data-i18n="route2.f1"><strong>Founder track</strong> &mdash; 8&ndash;12 week cohort</li>
-        <li data-i18n="route2.f2">Small group, so questions get answered</li>
-        <li data-i18n="route2.f3">Ends at Swarna, the full certification rung</li>
-      </ul>
-      <a href="mailto:academy@ayuceutical.in?subject=Join%20a%20Cohort" class="btn-outline" style="align-self:flex-start;" data-i18n="route2.cta">Join the Next Cohort</a>
-      <p class="route-note" data-i18n="route2.note">For BAMS and MD students, and practising doctors preparing to start a unit.</p>
+    <div class="reveal">
+      <span class="eyebrow">The book</span>
+      <h2>Sampannam Yogyaushadham</h2>
+      <p class="lead muted" style="margin-top:16px">The academy's handbook of Ayurvedic pharma-technology. It was launched at the 11th World Ayurveda Congress, Bhubaneswar, in December 2026 by Dr. Manisha Kothekar, Chairperson, NCISM.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="gallery.html#book">Paperback &amp; Kindle</a>
+        <a class="btn btn-line" href="gallery.html?f=launch">Launch photos</a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- Mentors -->
-<section class="mentors-section" id="mentors">
-  <div class="reveal">
-    <h2 style="font-size:clamp(32px,5vw,52px);margin-bottom:12px;" data-i18n="mentors.title">Taught by people who still do the work</h2>
-    <div class="about-text">
-      <p data-i18n="mentors.desc1">The academy is led by Dr. Vikas Saroch and Dr. Neetika Saroch, both MD (Ayurveda), and taught by a cadre of mentors drawn from clinical practice and licensed manufacturing. Between practice and the technical direction of a GMP-certified unit, the material taught here is the material used in production &mdash; which is why the sessions are demonstrations rather than lectures.</p>
-      <p data-i18n="mentors.desc2">HHAP, the unit behind the teaching, holds AYUSH manufacturing licence HP-301-Ay and operates from Kangra, Himachal Pradesh.</p>
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px">
+      <div><span class="eyebrow">Gallery</span><h2>From WAC 2026 and the book launch</h2></div>
+      <a class="link-arrow" href="gallery.html">Open the full gallery</a>
     </div>
-  </div>
-
-  <!-- Lead Mentors -->
-  <div class="mentors-leads reveal">
-    <div class="mentor-card">
-      <img class="mentor-card-img" src="mentors/vikas-saroch.jpg?v=3" alt="Dr. Vikas Saroch" loading="lazy">
-      <div class="mentor-card-body">
-        <div class="mentor-card-name">Dr. Vikas Saroch, MD (Ayurveda)</div>
-        <div class="mentor-card-role">Rasashastra &amp; Pharmaceutical Manufacturing</div>
-        <div class="mentor-card-loc">Lead Mentor &middot; Himachal Pradesh</div>
-        <p class="mentor-card-bio">Co-founder of Ayuceutical&reg; and Technical Director of HHAP, AYUSH Lic. HP-301-Ay. Guides students through raw drug authentication, classical pharmaceutics and the licensing route to a GMP unit.</p>
-      </div>
-    </div>
-    <div class="mentor-card">
-      <img class="mentor-card-img" src="mentors/neetika-saroch.jpg?v=2" alt="Dr. Neetika Saroch" loading="lazy">
-      <div class="mentor-card-body">
-        <div class="mentor-card-name">Dr. Neetika Saroch, MD (Ayurveda)</div>
-        <div class="mentor-card-role">Panchakarma &amp; Clinical Practice</div>
-        <div class="mentor-card-loc">Founder &middot; Himachal Pradesh</div>
-        <p class="mentor-card-bio">Founder of Ayuceutical&reg;. Guides the clinical side of the curriculum and prepares candidates to run a practice alongside a manufacturing venture.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mentor Cadre -->
-  <div class="reveal">
-    <div class="mentor-cadre-heading" data-i18n="mentors.cadre">The Mentor Cadre</div>
-  </div>
-  <div class="mentors-cadre-grid reveal">
-    <div class="mentor-card">
-      <img class="mentor-card-img" src="mentors/amit-mane.jpg?v=3" alt="Dr. Gaurav Desai" loading="lazy">
-      <div class="mentor-card-body">
-        <div class="mentor-card-name">Dr. Gaurav Desai, MD (Ayurveda)</div>
-        <div class="mentor-card-role">Pharmaceutical Industry &amp; Product Development</div>
-        <div class="mentor-card-loc">Goa</div>
-        <p class="mentor-card-bio">Brings industry experience in new product development. Guides founders through formulation briefs, pilot batches and moving a concept into a licensed product line.</p>
-      </div>
-    </div>
-    <div class="mentor-card">
-      <img class="mentor-card-img" src="mentors/gaurav-desai.jpg?v=2" alt="Dr. Amit Mane" loading="lazy">
-      <div class="mentor-card-body">
-        <div class="mentor-card-name">Dr. Amit Mane, MD (Ayurveda)</div>
-        <div class="mentor-card-role">Rasashastra &amp; Bhaishajya Kalpana</div>
-        <div class="mentor-card-loc">Maharashtra</div>
-        <p class="mentor-card-bio">Over a decade of teaching and university examination duty. Trains delegates on the Make zone &mdash; classical preparation methods and scale-up into pharmacy practice.</p>
-      </div>
-    </div>
-    <div class="mentor-card">
-      <img class="mentor-card-img" src="mentors/santosh-b.jpg?v=2" alt="Dr. Samir Sitaram" loading="lazy">
-      <div class="mentor-card-body">
-        <div class="mentor-card-name">Dr. Samir Sitaram, MD (Ayurveda)</div>
-        <div class="mentor-card-role">Dravyaguna &amp; Raw-Material Authentication</div>
-        <div class="mentor-card-loc">Maharashtra</div>
-        <p class="mentor-card-bio">Teaching and project-guidance background in materia medica. Equips delegates on the Authenticate zone &mdash; identity, substitution and supplier evaluation of raw drugs.</p>
-      </div>
-    </div>
-    <div class="mentor-card">
-      <img class="mentor-card-img" src="mentors/rajesh-sharma.jpg?v=2" alt="Dr. Santosh B" loading="lazy">
-      <div class="mentor-card-body">
-        <div class="mentor-card-name">Dr. Santosh B, MD (Ayurveda), PhD</div>
-        <div class="mentor-card-role">Pharmaceutics &amp; GMP Manufacturing</div>
-        <div class="mentor-card-loc">Karnataka</div>
-        <p class="mentor-card-bio">Academic and licensed-manufacturing background. Demonstrates in-process controls, batch documentation and the practical side of running a GMP unit.</p>
-      </div>
-    </div>
-    <div class="mentor-card">
-      <img class="mentor-card-img" src="mentors/samir-sitaram.jpg?v=3" alt="Dr. Rajesh Sharma" loading="lazy">
-      <div class="mentor-card-body">
-        <div class="mentor-card-name">Dr. Rajesh Sharma, MD (Ayurveda)</div>
-        <div class="mentor-card-role">Quality Control &amp; Regulatory Affairs</div>
-        <div class="mentor-card-loc">Jammu &amp; Kashmir</div>
-        <p class="mentor-card-bio">Teaching and seminar-convening experience. Prepares candidates on the Quality &amp; Law zone &mdash; testing protocols, licensing files and regulatory documentation.</p>
-      </div>
-    </div>
-  </div>
-  <p class="mentor-cadre-note reveal" data-i18n="mentors.cadre_note">Experienced practitioners and manufacturing specialists can apply to join the mentor cadre.</p>
-</section>
-
-<!-- Stats Row -->
-<div class="stats-row reveal">
-  <div class="stat">
-    <div class="stat-value">MD, PhD</div>
-    <div class="stat-label" data-i18n="stat.s1">Specialisation</div>
-  </div>
-  <div class="stat">
-    <div class="stat-value">GMP</div>
-    <div class="stat-label" data-i18n="stat.s2">Certified unit behind the teaching</div>
-  </div>
-  <div class="stat">
-    <div class="stat-value">4</div>
-    <div class="stat-label" data-i18n="stat.s3">Curriculum zones</div>
-  </div>
-  <div class="stat">
-    <div class="stat-value">180+</div>
-    <div class="stat-label" data-i18n="stat.s4">Peer-reviewed publications from the team</div>
-  </div>
-</div>
-
-<!-- CTA -->
-<section class="cta-section" id="contact">
-  <div class="cta-heading reveal">
-    <h2 data-i18n="cta.title">Tell us which route fits</h2>
-  </div>
-  <div class="cta-content reveal">
-    <p data-i18n="cta.desc">Colleges: send a date range and we will send a proposal on letterhead. Individuals: tell us where you are in your training and we will point you to the right cohort.</p>
-    <div class="cta-actions">
-      <a href="mailto:academy@ayuceutical.in?subject=College%20Partnership%20Enquiry" class="btn-primary" data-i18n="cta.btn1">Colleges &mdash; Request a Proposal</a>
-      <a href="mailto:academy@ayuceutical.in?subject=Join%20a%20Cohort" class="btn-outline" data-i18n="cta.btn2">Individuals &mdash; Join a Cohort</a>
+    <div class="teaser reveal">
+      <a href="gallery.html?f=wac"><img src="passport-assets/p2.jpg" alt="Pavilion Passport, WAC 2026" loading="lazy" style="object-position:top"><span>WAC 2026</span></a>
+      <a href="gallery.html?f=launch"><img src="mentors/mentors-group.jpg" alt="Academy mentors" loading="lazy"><span>Book launch</span></a>
+      <a href="gallery.html?f=passport"><img src="passport-assets/p10.jpg" alt="Pavilion Passport, journey complete" loading="lazy" style="object-position:top"><span>Pavilion Passport</span></a>
+      <a href="gallery.html?f=passport" style="grid-column:2/4"><img src="passport-assets/p12.jpg" alt="Organised by Ayuceutical&reg; Wellness &amp; Academy Pvt. Ltd." loading="lazy" style="object-position:center 30%"><span>Organisers</span></a>
     </div>
   </div>
 </section>
 
-<!-- Footer -->
+<section class="paper2">
+  <div class="wrap">
+    <div class="grid g3">
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></svg></div><h3>For principals</h3><p>Book a seminar or workshop for your batch. Send us your dates on WhatsApp and we will reply with a proposal on letterhead.</p><div class="actions" style="margin-top:20px"><a class="link-arrow" href="colleges.html#enquire">Enquire for a session</a></div></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><h3>Student Corner</h3><p>Ask about careers in Ayurvedic manufacturing, licensing, higher studies or the cohort. A mentor replies.</p><div class="actions" style="margin-top:20px"><a class="link-arrow" href="student-corner.html#ask">Ask a question</a></div></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.3"/><path d="M3.5 19c0-3 2.5-5.2 5.5-5.2s5.5 2.2 5.5 5.2M15 14.2c3 0 5.5 1.7 5.5 4.8"/></svg></div><h3>Join our team</h3><p>MD scholars, faculty and student ambassadors who want to teach, coordinate or host sessions in their state.</p><div class="actions" style="margin-top:20px"><a class="link-arrow" href="join.html">See open roles</a></div></div>
+    </div>
+  </div>
+</section>
+<section class="cta-band"><div class="wrap reveal">
+  <span class="eyebrow">Next step</span>
+  <h2>Tell us which route fits</h2>
+  <p>Colleges: send a date range and we will send a proposal. Students and doctors: tell us where you are in your training and we will suggest the right programme.</p>
+  <div class="actions" style="justify-content:center"><a class="btn btn-gold" href="colleges.html#enquire">College enquiry</a><a class="btn btn-wa" href="https://wa.me/918437162633" target="_blank" rel="noopener"><svg style="width:18px;height:18px" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></svg> WhatsApp us</a></div>
+</div></section>
+</main>
+<div class="creds"><span><b>AYUSH Lic.</b> HP-301-Ay (HHAP)</span><span><b>GMP</b> certified unit &middot; Kangra</span><span><b>WAC 2026</b> &middot; Bhubaneswar</span><span><b>ISBN</b> 978-81-183795-0-8</span></div>
 <footer class="footer">
-  <div>
-    <div class="footer-brand">Ayuceutical<sup>&reg;</sup> Academy</div>
-    <p class="footer-desc" data-i18n="footer.desc">Rasashastra and pharma-tech mentorship for Ayurvedic doctors and students across India, on campus and in cohorts.</p>
-  </div>
-  <div>
-    <div class="footer-heading" data-i18n="footer.programmes">Programmes</div>
-    <ul class="footer-links">
-      <li><a href="#programmes" data-i18n="footer.colleges">For colleges</a></li>
-      <li><a href="#programmes" data-i18n="footer.founder">Founder track</a></li>
-      <li><a href="#curriculum" data-i18n="nav.curriculum">Curriculum</a></li>
-      <li><a href="#mentors" data-i18n="nav.mentors">Mentors</a></li>
-    </ul>
-  </div>
-  <div>
-    <div class="footer-heading" data-i18n="nav.contact">Contact</div>
-    <ul class="footer-links">
-      <li><a href="mailto:academy@ayuceutical.in">academy@ayuceutical.in</a></li>
-      <li><a href="tel:+918219283100">+91 82192 83100</a></li>
-      <li><a href="https://wa.me/918437162633" target="_blank" rel="noopener">Enquire</a></li>
-    </ul>
-  </div>
-  <div>
-    <div class="footer-heading" data-i18n="footer.delivered">Delivered</div>
-    <ul class="footer-links">
-      <li><span data-i18n="footer.del1">Across India, on campus and online.</span></li>
-      <li><span data-i18n="footer.del2">Unit at Kangra, Himachal Pradesh.</span></li>
-    </ul>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; 2026 Ayuceutical Wellness &amp; Academy Pvt. Ltd., Fatehpur, Dharamshala, Kangra, HP</span>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <span class="brand-name">Ayuceutical<sup>&reg;</sup> Academy</span>
+        <p class="about">Rasashastra and Ayurvedic pharma-tech mentorship for colleges, students and doctors across India, on campus and online.</p>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul><li><a href="curriculum.html">Curriculum &middot; 5 stations</a></li><li><a href="programmes.html">Programmes</a></li><li><a href="gallery.html#book">The book</a></li><li><a href="gallery.html">Gallery</a></li></ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul><li><a href="colleges.html">For colleges &amp; principals</a></li><li><a href="student-corner.html">Student Corner</a></li><li><a href="join.html">Join our team</a></li><li><a href="about.html">Mentors</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:academy@ayuceutical.in">academy@ayuceutical.in</a></li>
+          <li><a href="tel:+918219283100">+91 82192 83100</a></li>
+          <li><a href="https://wa.me/918437162633" target="_blank" rel="noopener">WhatsApp +91 84371 62633</a></li>
+          <li>Fatehpur, Dharamshala, Kangra, HP 176215</li>
+          <li><a href="https://instagram.com/ayuceutical" target="_blank" rel="noopener">Instagram @ayuceutical</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Ayuceutical&reg; Wellness &amp; Academy Pvt. Ltd. All rights reserved.</span>
+      <span>Patient care: <a href="https://ayuceutical.com" target="_blank" rel="noopener">ayuceutical.com</a></span>
+    </div>
   </div>
 </footer>
-
-<!-- WhatsApp -->
-<a href="https://wa.me/918437162633" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-</a>
-
-<script>
-// ── Scroll reveal ──
-(function() {
-  var els = document.querySelectorAll('.reveal, .reveal-stagger');
-  if (!els.length) return;
-  var io = new IntersectionObserver(function(entries) {
-    entries.forEach(function(e) {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-  els.forEach(function(el) { io.observe(el); });
-})();
-
-// ── Nav scroll ──
-(function() {
-  var nav = document.getElementById('mainNav');
-  if (!nav) return;
-  window.addEventListener('scroll', function() {
-    var root = document.documentElement;
-    var theme = root.getAttribute('data-theme');
-    if (window.scrollY > 60) {
-      nav.style.background = theme === 'light' ? 'rgba(253,250,245,0.97)' : 'rgba(10,8,5,0.95)';
-    } else {
-      nav.style.background = theme === 'light' ? 'rgba(253,250,245,0.85)' : 'rgba(10,8,5,0.7)';
-    }
-  });
-})();
-
-// ── Smooth scroll (CSS scroll-behavior handles the animation, just close mobile menu) ──
-document.querySelectorAll('a[href^="#"]').forEach(function(a) {
-  a.addEventListener('click', function() {
-    document.getElementById('mainNav').classList.remove('menu-open');
-  });
-});
-
-// ── Mobile menu toggle ──
-(function() {
-  var toggle = document.getElementById('navToggle');
-  var nav = document.getElementById('mainNav');
-  if (!toggle || !nav) return;
-  toggle.addEventListener('click', function() {
-    nav.classList.toggle('menu-open');
-  });
-})();
-
-// ── Zone accordion ──
-(function() {
-  var cards = document.querySelectorAll('.zone-card[data-zone]');
-  if (!cards.length) return;
-  var grid = document.querySelector('.zones-grid');
-  function activateZone(idx) {
-    cards.forEach(function(c, i) {
-      if (i === idx) {
-        c.classList.add('active');
-      } else {
-        c.classList.remove('active');
-      }
-    });
-    var cols = [];
-    cards.forEach(function(c, i) {
-      cols.push(i === idx ? '3fr' : '1fr');
-    });
-    if (window.innerWidth > 900) {
-      grid.style.gridTemplateColumns = cols.join(' ');
-    }
-  }
-  cards.forEach(function(card, i) {
-    card.addEventListener('click', function() { activateZone(i); });
-  });
-  window.addEventListener('resize', function() {
-    if (window.innerWidth <= 900) {
-      grid.style.gridTemplateColumns = '';
-    }
-  });
-})();
-
-// ── Theme toggle ──
-(function() {
-  var btn = document.getElementById('themeToggle');
-  var icon = document.getElementById('themeIcon');
-  var label = document.getElementById('themeLabel');
-  var root = document.documentElement;
-  var nav = document.getElementById('mainNav');
-
-  // Restore saved theme
-  try {
-    var saved = localStorage.getItem('aa-theme');
-    if (saved === 'light' || saved === 'dark') {
-      root.setAttribute('data-theme', saved);
-    }
-  } catch(e) {}
-
-  function updateBtn() {
-    var isDark = root.getAttribute('data-theme') === 'dark';
-    icon.innerHTML = isDark ? '&#9788;' : '&#9790;';
-    label.textContent = isDark ? 'Light' : 'Dark';
-    // Reset nav background
-    if (nav) {
-      nav.style.background = '';
-      window.dispatchEvent(new Event('scroll'));
-    }
-  }
-  updateBtn();
-
-  btn.addEventListener('click', function() {
-    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    try { localStorage.setItem('aa-theme', next); } catch(e) {}
-    updateBtn();
-  });
-})();
-
-// ── Language toggle (EN/HI) ──
-(function() {
-  var btn = document.getElementById('langToggle');
-  var label = document.getElementById('langLabel');
-  var currentLang = 'en';
-
-  // Store original English innerHTML
-  var originals = {};
-  document.querySelectorAll('[data-i18n]').forEach(function(el) {
-    originals[el.getAttribute('data-i18n')] = el.innerHTML;
-  });
-
-  var hi = {
-    'nav.curriculum': 'पाठ्यक्रम',
-    'nav.programmes': 'कार्यक्रम',
-    'nav.mentors': 'मार्गदर्शक',
-    'nav.contact': 'संपर्क',
-    'nav.cta': 'शुरू करें',
-    'hero.eyebrow': 'आयुर्वेदिक फार्मा-टेक मेंटरशिप &middot; भारत',
-    'hero.title': 'आप शास्त्र पढ़ सकते हैं।<br><em>क्या आप औषधि बना सकते हैं?</em>',
-    'hero.desc': 'Ayuceutical&reg; Academy रसशास्त्र और आयुर्वेदिक फार्मास्यूटिक्स में एक मेंटरशिप कार्यक्रम है &mdash; प्रमाणीकरण, निर्माण, लाइसेंसिंग और गुणवत्ता विधि।',
-    'hero.sub': 'कॉलेज इसे पूरे बैच के लिए कैम्पस पर लाते हैं। व्यक्तिगत चिकित्सक और छात्र सीधे कोहॉर्ट में शामिल होते हैं।',
-    'hero.cta1': 'अपना रास्ता खोजें',
-    'hero.cta2': 'पाठ्यक्रम देखें',
-    'hero.footer': 'पूरे भारत में, कैम्पस पर और ऑनलाइन',
-    'taught.title': 'उनसे सीखें जो<br>आज भी <em>यह काम करते हैं</em>',
-    'taught.desc': 'MD विशेषज्ञों द्वारा पढ़ाया जाता है जो GMP-प्रमाणित विनिर्माण इकाई चलाते हैं, इसलिए आप जो सीखते हैं वही उत्पादन में आवश्यक है।',
-    'ladder.eyebrow': 'प्रमाणन सोपान',
-    'ladder.title': 'रसशास्त्र की धातुओं के नाम पर। प्रत्येक ज़ोन पूरा करने पर छात्र एक सोपान ऊपर चढ़ता है।',
-    'ladder-swarna': 'स्वर्ण',
-    'ladder-swarna-en': 'सोना',
-    'ladder-swarna-desc': 'चारों ज़ोन, प्रमाणपत्र सहित',
-    'ladder-tamra': 'ताम्र',
-    'ladder-tamra-en': 'ताँबा',
-    'ladder-tamra-desc': 'एक ज़ोन में दक्षता',
-    'ladder-kansya': 'कांस्य',
-    'ladder-kansya-en': 'काँसा',
-    'ladder-kansya-desc': 'दो ज़ोन में दक्षता',
-    'ladder-rajata': 'रजत',
-    'ladder-rajata-en': 'चाँदी',
-    'ladder-rajata-desc': 'तीन ज़ोन में दक्षता',
-    'zones.title': 'चार ज़ोन, क्रमबद्ध शिक्षण',
-    'zones.desc': 'प्रत्येक ज़ोन सामग्री के साथ एक कार्यशाला है। छात्र प्रमाणित करते हैं, तैयार करते हैं, प्रलेखित करते हैं और प्रस्तुत करते हैं &mdash; इसी क्रम में, क्योंकि काम इसी क्रम में होता है।',
-    'zone1.label': '01 &ensp; प्रमाणीकरण',
-    'zone1.title': 'प्रमाणीकरण',
-    'zone1.sub': 'कच्ची औषधि पहचान',
-    'zone1.desc': 'जड़ी-बूटियों, खनिजों और धातुओं की इन्द्रियगम्य और रासायनिक पहचान।',
-    'zone2.label': '02 &ensp; निर्माण',
-    'zone2.title': 'निर्माण',
-    'zone2.sub': 'शास्त्रीय विनिर्माण',
-    'zone2.desc': 'भस्म, आसव-अरिष्ट, स्नेह कल्पना आदि का पारम्परिक विधियों से हस्त-निर्माण।',
-    'zone3.label': '03 &ensp; लाइसेंस',
-    'zone3.title': 'लाइसेंस से लॉन्च तक',
-    'zone3.sub': 'नियामक एवं लाइसेंसिंग',
-    'zone3.desc': 'AYUSH लाइसेंसिंग, GMP अनुपालन, FSSAI पंजीकरण और उत्पाद-लॉन्च प्रलेखन।',
-    'zone4.label': '04 &ensp; गुणवत्ता और विधि',
-    'zone4.title': 'गुणवत्ता और विधि',
-    'zone4.sub': 'परीक्षण और अनुपालन',
-    'zone4.desc': 'Drug Testing Laboratory प्रोटोकॉल, विनिर्देश लेखन, और विज्ञापन एवं लेबलिंग नियम जो भारत में बिकने वाले प्रत्येक आयुर्वेदिक उत्पाद को नियंत्रित करते हैं।',
-    'routes.title': 'दो रास्ते',
-    'routes.desc': 'पाठ्यक्रम दोनों में समान है। अंतर यह है कि कौन व्यवस्था करता है, आप कितना समय देते हैं, और मार्गदर्शन कितना निकटतम होता है।',
-    'route1.label': 'रास्ता एक',
-    'route1.name': 'कॉलेजों के लिए',
-    'route1.desc': 'हम आपके कैम्पस पर आकर पूरे बैच को पढ़ाते हैं। Entrepreneurship cell के माध्यम से व्यवस्थित, संस्था द्वारा भुगतान।',
-    'route1.f1': '<strong>कैम्पस सेमिनार</strong> &mdash; 2 घंटे, पूरा बैच',
-    'route1.f2': '<strong>फार्मा-टेक कार्यशाला</strong> &mdash; 1&ndash;2 दिन, हस्त-प्रशिक्षण',
-    'route1.f3': '<strong>उद्योग भागीदारी</strong> &mdash; केस-दर-केस चर्चा',
-    'route1.cta': 'प्रस्ताव का अनुरोध करें',
-    'route1.note': 'प्राचार्यों और RIEDC समन्वयकों के लिए। संस्थागत शुल्क; छात्रों को कोई भुगतान नहीं।',
-    'route2.label': 'रास्ता दो',
-    'route2.name': 'चिकित्सकों और छात्रों के लिए',
-    'route2.desc': 'स्वयं एक छोटे कोहॉर्ट में शामिल हों। चारों ज़ोन में आठ से बारह सप्ताह का सीधा मेंटरशिप, एक ही मार्गदर्शक टीम के साथ।',
-    'route2.f1': '<strong>फाउंडर ट्रैक</strong> &mdash; 8&ndash;12 सप्ताह कोहॉर्ट',
-    'route2.f2': 'छोटा समूह, इसलिए हर सवाल का जवाब मिलता है',
-    'route2.f3': 'स्वर्ण सोपान पर समाप्त, पूर्ण प्रमाणन',
-    'route2.cta': 'अगले कोहॉर्ट में शामिल हों',
-    'route2.note': 'BAMS और MD छात्रों के लिए, और इकाई शुरू करने की तैयारी कर रहे चिकित्सकों के लिए।',
-    'mentors.title': 'उनसे सीखें जो आज भी यह काम करते हैं',
-    'mentors.desc1': 'अकादमी का नेतृत्व डॉ. विकास सरोच और डॉ. नीतिका सरोच करते हैं, दोनों MD (आयुर्वेद), और नैदानिक अभ्यास एवं लाइसेंस्ड विनिर्माण से आए मार्गदर्शकों की एक टोली द्वारा पढ़ाया जाता है। अभ्यास और GMP-प्रमाणित इकाई के तकनीकी निर्देशन के बीच, यहाँ जो पढ़ाया जाता है वही उत्पादन में प्रयोग होता है &mdash; इसीलिए सत्र व्याख्यान नहीं, प्रदर्शन हैं।',
-    'mentors.desc2': 'HHAP, शिक्षण के पीछे की इकाई, AYUSH विनिर्माण लाइसेंस HP-301-Ay रखती है और काँगड़ा, हिमाचल प्रदेश से संचालित है।',
-    'mentors.cadre': 'मार्गदर्शक मण्डली',
-    'mentors.cadre_note': 'अनुभवी चिकित्सक और विनिर्माण विशेषज्ञ मार्गदर्शक मण्डली में शामिल होने के लिए आवेदन कर सकते हैं।',
-    'stat.s1': 'विशेषज्ञता',
-    'stat.s2': 'शिक्षण के पीछे प्रमाणित इकाई',
-    'stat.s3': 'पाठ्यक्रम ज़ोन',
-    'stat.s4': 'टीम से peer-reviewed प्रकाशन',
-    'cta.title': 'बताइए कौन-सा रास्ता उपयुक्त है',
-    'cta.desc': 'कॉलेज: तिथि सीमा भेजें और हम लेटरहेड पर प्रस्ताव भेजेंगे। व्यक्तिगत: बताएँ कि आप अपने प्रशिक्षण में कहाँ हैं और हम सही कोहॉर्ट की ओर मार्गदर्शन करेंगे।',
-    'cta.btn1': 'कॉलेज &mdash; प्रस्ताव का अनुरोध',
-    'cta.btn2': 'व्यक्तिगत &mdash; कोहॉर्ट में शामिल हों',
-    'footer.desc': 'भारत भर में आयुर्वेदिक चिकित्सकों और छात्रों के लिए रसशास्त्र और फार्मा-टेक मेंटरशिप, कैम्पस पर और कोहॉर्ट में।',
-    'footer.programmes': 'कार्यक्रम',
-    'footer.colleges': 'कॉलेजों के लिए',
-    'footer.founder': 'फाउंडर ट्रैक',
-    'footer.delivered': 'वितरण',
-    'footer.del1': 'पूरे भारत में, कैम्पस पर और ऑनलाइन।',
-    'footer.del2': 'इकाई काँगड़ा, हिमाचल प्रदेश में।'
-  };
-
-  // Restore saved language
-  try {
-    var saved = localStorage.getItem('aa-lang');
-    if (saved === 'hi') {
-      currentLang = 'hi';
-      applyLang('hi');
-      label.textContent = 'EN';
-      document.documentElement.setAttribute('lang', 'hi');
-    }
-  } catch(e) {}
-
-  function applyLang(lang) {
-    document.querySelectorAll('[data-i18n]').forEach(function(el) {
-      var key = el.getAttribute('data-i18n');
-      if (lang === 'hi' && hi[key]) {
-        el.innerHTML = hi[key];
-      } else if (lang === 'en' && originals[key]) {
-        el.innerHTML = originals[key];
-      }
-    });
-  }
-
-  btn.addEventListener('click', function() {
-    if (currentLang === 'en') {
-      currentLang = 'hi';
-      applyLang('hi');
-      label.textContent = 'EN';
-      document.documentElement.setAttribute('lang', 'hi');
-    } else {
-      currentLang = 'en';
-      applyLang('en');
-      label.textContent = 'HI';
-      document.documentElement.setAttribute('lang', 'en');
-    }
-    try { localStorage.setItem('aa-lang', currentLang); } catch(e) {}
-  });
-})();
-
-</script>
+<a class="wa-float" href="https://wa.me/918437162633" target="_blank" rel="noopener" aria-label="Chat with the academy on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></svg></a>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
